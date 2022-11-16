@@ -19,6 +19,7 @@ Icon | URL
 ![mt](https://user-images.githubusercontent.com/80127898/199256715-c9aeb9ea-a4ed-4e67-905e-8d6a13368f48.gif) | https://www.wikitree.com/images/icons/dna/mt.gif
 ![X](https://user-images.githubusercontent.com/80127898/199256732-57e15732-0c30-48ad-81e4-a6743e29f6ce.gif) | https://www.wikitree.com/images/icons/dna/X.gif
 ![Y](https://user-images.githubusercontent.com/80127898/199256743-7458d4fa-dbcb-475c-be1e-d59e9ac344fa.gif) | https://www.wikitree.com/images/icons/dna/Y.gif
+![DNA-confirmed](https://www.wikitree.com/images/icons/dna/DNA-confirmed.gif) | https://www.wikitree.com/images/icons/dna/DNA-confirmed.gif
 
 ## Navigation
 
