@@ -32,6 +32,11 @@ Icon | URL
 ![help-nav](https://user-images.githubusercontent.com/80127898/199256640-c84bb618-6809-42ff-820b-f42ef5744951.gif) | https://www.wikitree.com/images/icons/help-nav.gif
 ![home-nav](https://user-images.githubusercontent.com/80127898/199256680-ec6e297a-7043-4b22-a669-3ac2a15a2800.gif) | https://www.wikitree.com/images/icons/home-nav.gif
 ![person-nav](https://user-images.githubusercontent.com/80127898/199256669-72b8cd1b-6e2f-4f5f-bcab-2c7e48ed17dd.gif) | https://www.wikitree.com/images/icons/person-nav.gif
+![back](https://user-images.githubusercontent.com/80127898/220160255-29029add-077a-4380-bdb0-5442a45465bf.gif) | https://www.wikitree.com/images/icons/back.gif
+![top](https://user-images.githubusercontent.com/80127898/220160410-ded1a25d-36bc-4612-91a2-ca3b3e628704.gif) | https://www.wikitree.com/images/icons/top.gif
+![next](https://user-images.githubusercontent.com/80127898/220160432-d7dde872-bfd8-4b13-a48a-a113b088d84c.gif) | https://www.wikitree.com/images/icons/next.gif
+
+
 
 ## Privacy
 ### Open
