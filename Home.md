@@ -2,4 +2,4 @@
 
 Resource lists
 * [WikiTree Home Images & Logos](WikiTree-Images)
-* [Icons](WikiTree-icons)
+* [WikiTree Icons](WikiTree-icons)
